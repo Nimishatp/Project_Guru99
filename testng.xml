@@ -1,0 +1,25 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Guru99Suite">
+
+    <test name="AllTests">
+
+        <classes>
+                    <class name="mainhome.Homepage"/>
+                    <class name="selenium.Seleniummenu"/>
+                    <class name="insurance.Register"/>
+                    <class name="insurance.Insurancemenu"/>
+                    <class name="agile.Agile"/>
+                    <class name="bank.Bank"/>
+                    <class name="security.Security"/>
+                    <class name="telecom.Telecom"/>
+                    <class name="payment.Payment"/>
+                     <class name="newtours.Newtours"/>
+                     <class name="seo.SEO"/>
+
+            
+        </classes>
+
+    </test>
+
+</suite>

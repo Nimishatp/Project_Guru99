@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="8" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-31T16:52:13 IST" name="Default suite" finished-at="2026-05-31T16:53:26 IST" duration-ms="73608">
+    <groups>
+    </groups>
+    <test started-at="2026-05-31T16:52:13 IST" name="Default test" finished-at="2026-05-31T16:53:26 IST" duration-ms="73608">
+      <class name="insurance.Register">
+        <test-method is-config="true" signature="setup()[pri:0, instance:insurance.Register@752325ad]" started-at="2026-05-31T16:52:13 IST" name="setup" finished-at="2026-05-31T16:52:14 IST" duration-ms="1190" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="openRegisterPage()[pri:0, instance:insurance.Register@752325ad]" started-at="2026-05-31T16:52:14 IST" name="openRegisterPage" finished-at="2026-05-31T16:52:45 IST" duration-ms="31442" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openRegisterPage -->
+        <test-method signature="verifyEmptyFirstName()[pri:1, instance:insurance.Register@752325ad]" started-at="2026-05-31T16:52:45 IST" name="verifyEmptyFirstName" finished-at="2026-05-31T16:52:48 IST" duration-ms="2906" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEmptyFirstName -->
+        <test-method is-config="true" signature="openRegisterPage()[pri:0, instance:insurance.Register@752325ad]" started-at="2026-05-31T16:52:48 IST" name="openRegisterPage" finished-at="2026-05-31T16:52:53 IST" duration-ms="4250" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openRegisterPage -->
+        <test-method signature="verifyInvalidEmail()[pri:2, instance:insurance.Register@752325ad]" started-at="2026-05-31T16:52:53 IST" name="verifyInvalidEmail" finished-at="2026-05-31T16:52:54 IST" duration-ms="1165" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidEmail -->
+        <test-method is-config="true" signature="openRegisterPage()[pri:0, instance:insurance.Register@752325ad]" started-at="2026-05-31T16:52:54 IST" name="openRegisterPage" finished-at="2026-05-31T16:52:55 IST" duration-ms="1571" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openRegisterPage -->
+        <test-method signature="verifyEmptyPassword()[pri:3, instance:insurance.Register@752325ad]" started-at="2026-05-31T16:52:55 IST" name="verifyEmptyPassword" finished-at="2026-05-31T16:52:59 IST" duration-ms="3847" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEmptyPassword -->
+        <test-method is-config="true" signature="openRegisterPage()[pri:0, instance:insurance.Register@752325ad]" started-at="2026-05-31T16:52:59 IST" name="openRegisterPage" finished-at="2026-05-31T16:53:01 IST" duration-ms="1895" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openRegisterPage -->
+        <test-method signature="verifyPasswordMismatch()[pri:4, instance:insurance.Register@752325ad]" started-at="2026-05-31T16:53:01 IST" name="verifyPasswordMismatch" finished-at="2026-05-31T16:53:04 IST" duration-ms="3131" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPasswordMismatch -->
+        <test-method is-config="true" signature="openRegisterPage()[pri:0, instance:insurance.Register@752325ad]" started-at="2026-05-31T16:53:04 IST" name="openRegisterPage" finished-at="2026-05-31T16:53:06 IST" duration-ms="1632" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openRegisterPage -->
+        <test-method signature="verifyInvalidPhoneNumber()[pri:5, instance:insurance.Register@752325ad]" started-at="2026-05-31T16:53:06 IST" name="verifyInvalidPhoneNumber" finished-at="2026-05-31T16:53:10 IST" duration-ms="3859" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidPhoneNumber -->
+        <test-method is-config="true" signature="openRegisterPage()[pri:0, instance:insurance.Register@752325ad]" started-at="2026-05-31T16:53:10 IST" name="openRegisterPage" finished-at="2026-05-31T16:53:12 IST" duration-ms="1892" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openRegisterPage -->
+        <test-method signature="verifyMandatoryFields()[pri:6, instance:insurance.Register@752325ad]" started-at="2026-05-31T16:53:12 IST" name="verifyMandatoryFields" finished-at="2026-05-31T16:53:15 IST" duration-ms="3045" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMandatoryFields -->
+        <test-method is-config="true" signature="openRegisterPage()[pri:0, instance:insurance.Register@752325ad]" started-at="2026-05-31T16:53:15 IST" name="openRegisterPage" finished-at="2026-05-31T16:53:16 IST" duration-ms="1711" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openRegisterPage -->
+        <test-method signature="verifyBoundaryTesting()[pri:7, instance:insurance.Register@752325ad]" started-at="2026-05-31T16:53:16 IST" name="verifyBoundaryTesting" finished-at="2026-05-31T16:53:19 IST" duration-ms="2673" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBoundaryTesting -->
+        <test-method is-config="true" signature="openRegisterPage()[pri:0, instance:insurance.Register@752325ad]" started-at="2026-05-31T16:53:19 IST" name="openRegisterPage" finished-at="2026-05-31T16:53:21 IST" duration-ms="1667" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openRegisterPage -->
+        <test-method signature="verifySuccessfulRegistration()[pri:8, instance:insurance.Register@752325ad]" started-at="2026-05-31T16:53:21 IST" name="verifySuccessfulRegistration" finished-at="2026-05-31T16:53:26 IST" duration-ms="5384" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySuccessfulRegistration -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:insurance.Register@752325ad]" started-at="2026-05-31T16:53:26 IST" name="tearDown" finished-at="2026-05-31T16:53:26 IST" duration-ms="240" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- insurance.Register -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

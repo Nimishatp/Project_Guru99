@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Guru99Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="AllTests(failed)">
+    <classes>
+      <class name="insurance.Register">
+        <methods>
+          <include name="setup"/>
+          <include name="verifyBoundaryTesting"/>
+          <include name="tearDown"/>
+          <include name="verifyMandatoryFields"/>
+          <include name="verifyPasswordMismatch"/>
+          <include name="verifySuccessfulRegistration"/>
+          <include name="verifyInvalidPhoneNumber"/>
+        </methods>
+      </class> <!-- insurance.Register -->
+    </classes>
+  </test> <!-- AllTests(failed) -->
+</suite> <!-- Failed suite [Guru99Suite] -->
